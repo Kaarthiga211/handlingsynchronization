@@ -18,7 +18,7 @@ WebDriver driver=new ChromeDriver();
 driver.manage().window().maximize();
 driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 driver.get("https://shoppersstack.com/products_page/57");	
-driver.findElement(By.id("Check Delivery")).sendKeys("123456");
+driver.findElement(By.id("Check Delivery")).sendKeys("123455");
 WebElement checkbtn=driver.findElement(By.id("Check"));
 FluentWait<WebDriver> wait=new FluentWait<WebDriver>(driver);
 wait.pollingEvery(Duration.ofSeconds(1));
